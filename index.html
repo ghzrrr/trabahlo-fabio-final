@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Interativo de Lógica de Programação com JavaScript</title>
+    <style>
+        /* Estilos CSS usando vermelho e preto */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000000; /* Fundo preto */
+            color: #FF0000; /* Texto principal vermelho */
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #FF0000; /* Fundo do cabeçalho vermelho */
+            color: #000000; /* Texto do cabeçalho preto */
+            padding: 20px;
+            text-align: center;
+            border-bottom: 5px solid #000000;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background-color: #1a1a1a; /* Fundo da seção preto suave */
+            border: 2px solid #FF0000; /* Borda da seção vermelha */
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .section h2 {
+            color: #FF0000; /* Título da seção vermelho */
+            border-bottom: 2px dashed #FF0000;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+
+        .explanation {
+            margin-bottom: 15px;
+            color: #ccc; /* Texto da explicação cinza claro para contraste */
+        }
+
+        .code-example {
+            background-color: #000000; /* Fundo do código preto */
+            color: #FF0000; /* Texto do código vermelho */
+            padding: 15px;
+            border: 1px dashed #FF0000;
+            overflow-x: auto;
+            font-family: monospace;
+            margin-bottom: 15px;
+        }
+
+        .practical-example button {
+            background-color: #FF0000; /* Botão vermelho */
+            color: #000000; /* Texto do botão preto */
+            border: none;
+            padding: 10px 20px;
+            text-transform: uppercase;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .practical-example button:hover {
+            background-color: #cc0000; /* Vermelho mais escuro ao passar o mouse */
+        }
+
+        .result {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #FF6666; /* Vermelho mais claro para o resultado */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Guia Interativo de Lógica de Programação com JavaScript</h1>
+        <p>Desenvolvido para consolidar e demonstrar conhecimentos fundamentais.</p>
+    </header>
+
+    <div class="container">
+
+        <div id="variaveis" class="section">
+            <h2>1. Variáveis e Tipos de Dados</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> Variáveis são recipientes para armazenar valores de dados. Em JavaScript, temos tipos primários como <code>string</code> (texto), <code>number</code> (números) e <code>boolean</code> (verdadeiro/falso).</p>
+            </div>
+            <div class="code-example">
+                <pre><code>let nome = "Dev Júnior"; // string
+let idade = 25; // number
+const isActive = true; // boolean</code></pre>
+            </div>
+            <div class="practical-example">
+                <label for="inputVar">Insira seu nome:</label>
+                <input type="text" id="inputVar" value="Visitante">
+                <button onclick="exemploVariaveis()">Mostrar Tipo</button>
+                <p class="result" id="resultadoVar"></p>
+            </div>
+        </div>
+
+        <div id="arrays" class="section">
+            <h2>2. Arrays</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> Arrays são listas ordenadas que podem armazenar múltiplos valores, acessados através de um índice numérico (começando em 0).</p>
+            </div>
+            <div class="code-example">
+                <pre><code>let frutas = ["Maçã", "Banana", "Morango"];
+console.log(frutas[0]); // Saída: "Maçã"</code></pre>
+            </div>
+            <div class="practical-example">
+                <button onclick="exemploArray()">Acessar Terceiro Elemento</button>
+                <p class="result" id="resultadoArray"></p>
+            </div>
+        </div>
+        
+        <div id="operadores-matematicos" class="section">
+            <h2>3. Operadores Matemáticos</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> Usados para realizar operações aritméticas, como adição (<code>+</code>), subtração (<code>-</code>), multiplicação (<code>*</code>) e divisão (<code>/</code>).</p>
+            </div>
+            <div class="code-example">
+                <pre><code>let soma = 10 + 5; // 15
+let divisao = 10 / 2; // 5</code></pre>
+            </div>
+            <div class="practical-example">
+                <label for="num1">Número 1:</label>
+                <input type="number" id="num1" value="10" style="width: 60px;">
+                <label for="num2">Número 2:</label>
+                <input type="number" id="num2" value="5" style="width: 60px;">
+                <button onclick="exemploMatematico()">Multiplicar</button>
+                <p class="result" id="resultadoMatematico"></p>
+            </div>
+        </div>
+        
+        <div id="operadores-relacionais" class="section">
+            <h2>4. Operadores Relacionais</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> Comparadores que testam a relação entre dois valores, retornando um booleano (<code>true</code> ou <code>false</code>). Exemplos: Igual (<code>==</code>), Diferente (<code>!=</code>), Maior que (<code>></code>).</p>
+            </div>
+            <div class="code-example">
+                <pre><code>let maior = 10 > 5; // true
+let igual = (10 == "10"); // true (igualdade solta)</code></pre>
+            </div>
+            <div class="practical-example">
+                <button onclick="exemploRelacional()">10 é Maior que 5?</button>
+                <p class="result" id="resultadoRelacional"></p>
+            </div>
+        </div>
+        
+        <div id="operadores-logicos" class="section">
+            <h2>5. Operadores Lógicos</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> Usados para combinar expressões booleanas. Exemplos: E lógico (<code>&&</code>), OU lógico (<code>||</code>), NÃO lógico (<code>!</code>).</p>
+            </div>
+            <div class="code-example">
+                <pre><code>let teste = (true && false); // false
+let teste2 = (true || false); // true</code></pre>
+            </div>
+            <div class="practical-example">
+                <button onclick="exemploLogico()">Teste: 5>3 E 5<8</button>
+                <p class="result" id="resultadoLogico"></p>
+            </div>
+        </div>
+
+        <div id="if-else" class="section">
+            <h2>6. Estrutura Condicional IF/Else</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> Executa um bloco de código se uma condição for verdadeira (<code>if</code>), e um bloco diferente se for falsa (<code>else</code>).</p>
+            </div>
+            <div class="code-example">
+                <pre><code>if (idade >= 18) {
+    // código para maior de idade
+} else {
+    // código para menor de idade
+}</code></pre>
+            </div>
+            <div class="practical-example">
+                <label for="inputIdade">Sua Idade:</label>
+                <input type="number" id="inputIdade" value="17" style="width: 60px;">
+                <button onclick="exemploIfElse()">Verificar Maioridade</button>
+                <p class="result" id="resultadoIfElse"></p>
+            </div>
+        </div>
+
+        <div id="switch-case" class="section">
+            <h2>7. Estrutura de seleção Switch/Case</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> É uma alternativa para múltiplas condições <code>if/else if</code>, testando o valor de uma expressão contra diferentes casos.</p>
+            </div>
+            <div class="code-example">
+                <pre><code>switch (dia) {
+    case 1:
+        diaNome = "Domingo";
+        break;
+    default:
+        diaNome = "Dia Inválido";
+}</code></pre>
+            </div>
+            <div class="practical-example">
+                <label for="inputDia">Dia (1-7):</label>
+                <input type="number" id="inputDia" value="1" min="1" max="7" style="width: 60px;">
+                <button onclick="exemploSwitchCase()">Qual é o Dia?</button>
+                <p class="result" id="resultadoSwitchCase"></p>
+            </div>
+        </div>
+
+        <div id="while" class="section">
+            <h2>8. Estrutura de Repetição While</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> Repete um bloco de código enquanto uma condição especificada for verdadeira.</p>
+            </div>
+            <div class="code-example">
+                <pre><code>let i = 0;
+while (i < 3) {
+    console.log(i); // 0, 1, 2
+    i++;
+}</code></pre>
+            </div>
+            <div class="practical-example">
+                <button onclick="exemploWhile()">Contar até 3 (Ver no Console)</button>
+                <p class="result" id="resultadoWhile">Verifique o console (F12) após clicar.</p>
+            </div>
+        </div>
+
+        <div id="do-while" class="section">
+            <h2>9. Estrutura de Repetição Do/While</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> Semelhante ao <code>while</code>, mas garante que o bloco de código seja executado **pelo menos uma vez** antes de checar a condição.</p>
+            </div>
+            <div class="code-example">
+                <pre><code>let x = 0;
+do {
+    console.log(x); // Executa 0, depois checa a condição.
+    x++;
+} while (x < 0);</code></pre>
+            </div>
+            <div class="practical-example">
+                <button onclick="exemploDoWhile()">Executar Loop (Ver no Console)</button>
+                <p class="result" id="resultadoDoWhile">Verifique o console (F12) após clicar.</p>
+            </div>
+        </div>
+
+        <div id="for" class="section">
+            <h2>10. Estrutura de Repetição For</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> Mais comum para repetições com número fixo de iterações. Estrutura: <code>for (inicialização; condição; incremento)</code>.</p>
+            </div>
+            <div class="code-example">
+                <pre><code>for (let j = 1; j <= 3; j++) {
+    console.log(j); // 1, 2, 3
+}</code></pre>
+            </div>
+            <div class="practical-example">
+                <button onclick="exemploFor()">Contar de 1 a 3</button>
+                <p class="result" id="resultadoFor"></p>
+            </div>
+        </div>
+
+        <div id="for-each" class="section">
+            <h2>11. Estrutura de Repetição ForEach</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> Um método de <code>Array</code> que executa uma função uma vez para cada elemento do array. É mais legível para iterar sobre coleções.</p>
+            </div>
+            <div class="code-example">
+                <pre><code>let cores = ["Preto", "Vermelho"];
+cores.forEach(function(cor) {
+    console.log(cor);
+});</code></pre>
+            </div>
+            <div class="practical-example">
+                <button onclick="exemploForEach()">Listar Cores</button>
+                <p class="result" id="resultadoForEach"></p>
+            </div>
+        </div>
+
+        <div id="funcoes" class="section">
+            <h2>12. Funções em JavaScript</h2>
+            <div class="explanation">
+                <p><strong>Explicação:</strong> Blocos de código projetados para realizar uma tarefa específica. Permitem reutilização de código e organização.</p>
+            </div>
+            <div class="code-example">
+                <pre><code>function saudar(nome) {
+    return "Olá, " + nome + "!";
+}
+let mensagem = saudar("Usuário");</code></pre>
+            </div>
+            <div class="practical-example">
+                <button onclick="exemploFuncao()">Chamar Função</button>
+                <p class="result" id="resultadoFuncao"></p>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Função para Variáveis e Tipos de Dados
+        function exemploVariaveis() {
+            const nome = document.getElementById('inputVar').value;
+            const tipo = typeof nome;
+            document.getElementById('resultadoVar').textContent = `O valor "${nome}" tem o tipo de dado: ${tipo}.`;
+        }
+
+        // Função para Arrays
+        function exemploArray() {
+            const frutas = ["Maçã", "Banana", "Morango"];
+            document.getElementById('resultadoArray').textContent = `O terceiro elemento (índice 2) é: ${frutas[2]}.`;
+        }
+        
+        // Função para Operadores Matemáticos
+        function exemploMatematico() {
+            const num1 = parseInt(document.getElementById('num1').value);
+            const num2 = parseInt(document.getElementById('num2').value);
+            const resultado = num1 * num2;
+            document.getElementById('resultadoMatematico').textContent = `Resultado da Multiplicação (${num1} * ${num2}): ${resultado}.`;
+        }
+        
+        // Função para Operadores Relacionais
+        function exemploRelacional() {
+            const teste = 10 > 5;
+            document.getElementById('resultadoRelacional').textContent = `Resultado (10 > 5): ${teste}.`;
+        }
+
+        // Função para Operadores Lógicos
+        function exemploLogico() {
+            const teste = (5 > 3 && 5 < 8); // true && true = true
+            document.getElementById('resultadoLogico').textContent = `Resultado (5>3 E 5<8): ${teste}.`;
+        }
+
+        // Função para Estrutura Condicional IF/Else
+        function exemploIfElse() {
+            const idade = parseInt(document.getElementById('inputIdade').value);
+            let resultado;
+            if (idade >= 18) {
+                resultado = "Você é maior de idade.";
+            } else {
+                resultado = "Você é menor de idade.";
+            }
+            document.getElementById('resultadoIfElse').textContent = resultado;
+        }
+
+        // Função para Estrutura de seleção Switch/Case
+        function exemploSwitchCase() {
+            const diaNum = parseInt(document.getElementById('inputDia').value);
+            let diaNome;
+            switch (diaNum) {
+                case 1:
+                    diaNome = "Domingo";
+                    break;
+                case 2:
+                    diaNome = "Segunda-feira";
+                    break;
+                case 3:
+                    diaNome = "Terça-feira";
+                    break;
+                case 4:
+                    diaNome = "Quarta-feira";
+                    break;
+                case 5:
+                    diaNome = "Quinta-feira";
+                    break;
+                case 6:
+                    diaNome = "Sexta-feira";
+                    break;
+                case 7:
+                    diaNome = "Sábado";
+                    break;
+                default:
+                    diaNome = "Dia Inválido! Use um número de 1 a 7.";
+            }
+            document.getElementById('resultadoSwitchCase').textContent = `O dia correspondente é: ${diaNome}.`;
+        }
+
+        // Função para Estrutura de Repetição While (usa console para logar)
+        function exemploWhile() {
+            console.log("--- Exemplo While ---");
+            let i = 0;
+            while (i < 3) {
+                console.log(`Contagem While: ${i}`);
+                i++;
+            }
+            console.log("---------------------");
+        }
+
+        // Função para Estrutura de Repetição Do/While (usa console para logar)
+        function exemploDoWhile() {
+            console.log("--- Exemplo Do/While ---");
+            let x = 0;
+            // A condição (x < 0) é falsa, mas o bloco executa 1 vez
+            do {
+                console.log(`Contagem Do/While: ${x} (Executou pelo menos uma vez)`);
+                x++;
+            } while (x < 0);
+            console.log("------------------------");
+        }
+
+        // Função para Estrutura de Repetição For
+        function exemploFor() {
+            let resultado = "Contagem: ";
+            for (let j = 1; j <= 3; j++) {
+                resultado += j + (j < 3 ? ", " : ".");
+            }
+            document.getElementById('resultadoFor').textContent = resultado;
+        }
+
+        // Função para Estrutura de Repetição ForEach
+        function exemploForEach() {
+            const cores = ["Preto", "Vermelho", "Cinza"];
+            let lista = "Cores: ";
+            cores.forEach((cor, index) => {
+                lista += cor + (index < cores.length - 1 ? " / " : ".");
+            });
+            document.getElementById('resultadoForEach').textContent = lista;
+        }
+
+        // Função para Funções em JavaScript
+        function saudar(nome) {
+            return `Olá, ${nome}! A função retornou esta mensagem.`;
+        }
+
+        function exemploFuncao() {
+            const mensagem = saudar("Desenvolvedor");
+            document.getElementById('resultadoFuncao').textContent = mensagem;
+        }
+
+    </script>
+
+</body>
+</html>
